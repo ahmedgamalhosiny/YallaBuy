@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Wishlist - YallaBuy</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/shop.css">
+    <link rel="stylesheet" href="styles/whishlist.css">
+    <link rel="stylesheet" href="styles/footer.css">
+    <link rel="stylesheet" href="styles/toast.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <div class="nav">
+
+        <div class="brand">
+            <a href="index.html"><img src="assets/logo.png" alt="YallaBuy"></a>
+        </div>
+
+        <nav id="navMenu">
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#products">Products</a></li>
+
+                <li>
+                    <a href="wishlist.html" class="icon-link active">
+                        Wishlist
+                        <div class="icon-wrapper">
+                            <i class="fa-regular fa-heart nav-icon"></i>
+                            <span class="badge" id="wishlistCount">0</span>
+                        </div>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="cart.html" class="icon-link">
+                        Checkout
+                        <div class="icon-wrapper">
+                            <i class="fa-solid fa-cart-shopping nav-icon"></i>
+                            <span class="badge" id="cartCount">0</span>
+                        </div>
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+
+        <div class="header-right">
+            <div class="themes">
+                <button id="themeToggle" class="theme-btn">
+                    <i class="fa-solid fa-moon" id="themeIcon"></i>
+                </button>
+            </div>
+        </div>
+
+        <button class="menu-btn" id="menuBtn">&#9776;</button>
+    
+    </div>
+</header>
+
+
+<main class="wishlist-page">
+    <div class="container">
+        <h1 class="page-title">My Wishlist</h1>
+        
+        <div class="products" id="wishlistContainer">
+
+        </div>
+
+    </div>
+</main>
+
+
+<div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span id="toastMessage">Success!</span>
+</div>
+
+
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <img src="assets/logo.png" alt="YallaBuy">
+            <p>Your happiness starts with YallaBuy shopping. Discover amazing products and unbeatable deals.</p>
+        </div>
+
+        <div class="footer-links">
+
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="wishlist.html">Wishlist</a></li>
+                <li><a href="cart.html">Checkout</a></li>
+            </ul>
+
+        </div>
+
+
+        <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <p>support@yallabuy.com</p>
+            <p>+20 123 456 789</p>
+            <p>Cairo, Egypt</p>
+        </div>
+
+        <div class="footer-social">
+
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.Instagram.com/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.Twitter.com/" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.LinkedIn.com/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 YallaBuy. All rights reserved.</p>
+    </div>
+
+</footer>
+
+
+<script type="module" src="js/wishlist.js"></script>
+
+</body>
+</html>

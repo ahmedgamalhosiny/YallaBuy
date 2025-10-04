@@ -1,0 +1,22 @@
+:root {
+    --bg: #ffffff;
+    --text: #111111;
+    --muted: #777777;
+    --soft: #e0e0e0;
+    --accent: #ff9f29;
+    --footer-bg: #111111;
+    --gold: #FFD700;
+    --primary: #ff9f29;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
